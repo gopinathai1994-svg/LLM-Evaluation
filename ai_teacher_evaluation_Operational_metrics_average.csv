@@ -1,0 +1,8 @@
+﻿Metric,Average,Total
+Latency (seconds),13.547235,270.9447
+Input Tokens,2.2,44.0
+Output Tokens,3.1,62.0
+Total Tokens,5.3,106.0
+Input Cost (USD),0.0,9e-06
+Output Cost (USD),4e-06,7.4e-05
+Total Cost (USD),4e-06,8.3e-05

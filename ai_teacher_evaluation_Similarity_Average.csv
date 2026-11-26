@@ -1,0 +1,6 @@
+﻿Metric,Average Score
+BERT,0.797
+ROUGE-1,0.122
+ROUGE-2,0.026
+ROUGE-L,0.094
+METEOR,0.123
